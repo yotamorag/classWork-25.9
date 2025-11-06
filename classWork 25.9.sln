@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson 3", "Lesson 3\Lesson
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "horasha", "horasha\horasha.csproj", "{D9526B14-0B0B-4210-8D9F-D49FBBE52485}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "myDictionary", "myDictionary\myDictionary.csproj", "{6BAD6A8F-6A7C-4633-86C9-875935E0C5A2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{D9526B14-0B0B-4210-8D9F-D49FBBE52485}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D9526B14-0B0B-4210-8D9F-D49FBBE52485}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D9526B14-0B0B-4210-8D9F-D49FBBE52485}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BAD6A8F-6A7C-4633-86C9-875935E0C5A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BAD6A8F-6A7C-4633-86C9-875935E0C5A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BAD6A8F-6A7C-4633-86C9-875935E0C5A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BAD6A8F-6A7C-4633-86C9-875935E0C5A2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
